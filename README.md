@@ -1,4 +1,4 @@
-# skills
+# 🧰 skills
 
 A verified, deduplicated collection of agent skills, curated to seed the
 [Metaforge](https://github.com/GrizzlyBiscuit/metaforge) harness build — so the
